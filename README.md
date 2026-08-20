@@ -215,11 +215,6 @@ Added: Student{id=..., regNo=23BCY10082, ...}
 
 ---
 
-## 🎥 Optional Demo Video
-
-👉 \[Insert YouTube or Google Drive link if you record a walkthrough]
-
----
 
 ## 🙏 Acknowledgements
 
